@@ -14,7 +14,7 @@
   "members": {
     "in": {
       "label": "nifty500",
-      "n": 501,
+      "n": 500,
       "source": "fresh_fetch"
     },
     "us": {
@@ -23,5 +23,5 @@
       "source": "fresh_fetch"
     }
   },
-  "run_date": "2026-12-05"
+  "run_date": "2026-12-12"
 }
