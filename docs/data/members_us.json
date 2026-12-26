@@ -1,5 +1,5 @@
 {
-  "list_as_of": "2026-12-19",
+  "list_as_of": "2026-12-26",
   "symbols": [
     "MMM",
     "AOS",
@@ -14,7 +14,6 @@
     "ABNB",
     "AKAM",
     "ALB",
-    "ARE",
     "ALGN",
     "ALLE",
     "LNT",
@@ -98,6 +97,7 @@
     "CRL",
     "SCHW",
     "CHTR",
+    "LNG",
     "CVX",
     "CMG",
     "CB",
@@ -321,7 +321,6 @@
     "MNST",
     "MCO",
     "MS",
-    "MOS",
     "MSI",
     "MSCI",
     "NDAQ",
@@ -395,6 +394,7 @@
     "HOOD",
     "RKT",
     "ROK",
+    "ROIV",
     "ROL",
     "ROP",
     "ROST",
