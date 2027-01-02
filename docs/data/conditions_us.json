@@ -1,9 +1,9 @@
 {
   "gauges": {
     "breadth": {
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-31",
       "no_read_reason": null,
-      "position": 60.1,
+      "position": 52.6,
       "position_kind": "raw_pct_100",
       "source": {
         "provider": "Yahoo Finance via yfinance",
@@ -12,27 +12,23 @@
       "spark": [],
       "state": "broad",
       "status": "READ",
-      "value": 60.1,
+      "value": 52.6,
       "value_unit": "pct_members",
       "window": {
-        "n_eligible": 499,
+        "n_eligible": 500,
         "n_listed": 503
       }
     },
     "dollar": {
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-31",
       "no_read_reason": null,
-      "position": 8.25,
+      "position": 9.32,
       "position_kind": "raw_pct_12",
       "source": {
         "provider": "Yahoo Finance via yfinance",
         "series": "DX-Y.NYB"
       },
       "spark": [
-        [
-          "2026-10-09",
-          102.21
-        ],
         [
           "2026-10-16",
           101.84
@@ -76,11 +72,15 @@
         [
           "2026-12-25",
           106.06
+        ],
+        [
+          "2027-01-01",
+          107.44
         ]
       ],
       "state": "much_stronger",
       "status": "READ",
-      "value": 8.25,
+      "value": 9.32,
       "value_unit": "pct_change",
       "window": {
         "kind": "yoy",
@@ -88,19 +88,15 @@
       }
     },
     "oil": {
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-31",
       "no_read_reason": null,
-      "position": 86.2,
+      "position": 85.4,
       "position_kind": "percentile_10y",
       "source": {
         "provider": "Yahoo Finance via yfinance (Brent)",
         "series": "BZ=F"
       },
       "spark": [
-        [
-          "2026-10-09",
-          104.72
-        ],
         [
           "2026-10-16",
           109.86
@@ -144,11 +140,15 @@
         [
           "2026-12-25",
           90.8
+        ],
+        [
+          "2027-01-01",
+          90.33
         ]
       ],
       "state": "high",
       "status": "READ",
-      "value": 90.8,
+      "value": 90.33,
       "value_unit": "usd_per_bbl",
       "window": {
         "n": 2515,
@@ -156,19 +156,15 @@
       }
     },
     "rates": {
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-31",
       "no_read_reason": null,
-      "position": 98.8,
+      "position": 99.5,
       "position_kind": "percentile_10y",
       "source": {
         "provider": "Yahoo Finance via yfinance",
         "series": "^TNX"
       },
       "spark": [
-        [
-          "2026-10-09",
-          5.244
-        ],
         [
           "2026-10-16",
           5.098
@@ -212,11 +208,15 @@
         [
           "2026-12-25",
           5.028
+        ],
+        [
+          "2027-01-01",
+          5.2
         ]
       ],
       "state": "very_high",
       "status": "READ",
-      "value": 5.028,
+      "value": 5.2,
       "value_unit": "pct_yield",
       "window": {
         "n": 2512,
@@ -224,19 +224,15 @@
       }
     },
     "trend": {
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-31",
       "no_read_reason": null,
-      "position": 0.54,
+      "position": -1.88,
       "position_kind": "raw_pct_15",
       "source": {
         "provider": "Yahoo Finance via yfinance",
         "series": "^GSPC"
       },
       "spark": [
-        [
-          "2026-10-09",
-          7811.54
-        ],
         [
           "2026-10-16",
           7659.4399
@@ -280,11 +276,15 @@
         [
           "2026-12-25",
           7430.9302
+        ],
+        [
+          "2027-01-01",
+          7265.6099
         ]
       ],
       "state": "near",
       "status": "READ",
-      "value": 0.54,
+      "value": -1.88,
       "value_unit": "pct_of_avg",
       "window": {
         "kind": "sma_sessions",
@@ -292,19 +292,15 @@
       }
     },
     "volatility": {
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-31",
       "no_read_reason": null,
-      "position": 30.3,
+      "position": 54.3,
       "position_kind": "percentile_10y",
       "source": {
         "provider": "Yahoo Finance via yfinance",
         "series": "^VIX"
       },
       "spark": [
-        [
-          "2026-10-09",
-          14.84
-        ],
         [
           "2026-10-16",
           19.99
@@ -348,11 +344,15 @@
         [
           "2026-12-25",
           14.82
+        ],
+        [
+          "2027-01-01",
+          17.69
         ]
       ],
       "state": "normal",
       "status": "READ",
-      "value": 14.82,
+      "value": 17.69,
       "value_unit": "index",
       "window": {
         "n": 2515,
@@ -360,6 +360,6 @@
       }
     }
   },
-  "generated_at": "2026-12-26T03:15:30.515784+00:00",
+  "generated_at": "2027-01-02T03:15:04.465548+00:00",
   "market": "us"
 }
